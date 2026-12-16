@@ -7356,6 +7356,11 @@
     "columnHeaderFilterSearchConfig.searchExpr": {
       "vue": "search-expr"
     },
+    "columnLookupDataSourceArg": {
+      "angular": "dxo-column-lookup-data-source-arg",
+      "react": "ColumnLookupDataSourceArg",
+      "vue": "DxColumnLookupDataSourceArg"
+    },
     "columnProperties": {
       "angular": "dxo-column-properties",
       "react": "ColumnProperties",

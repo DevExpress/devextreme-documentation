@@ -3,9 +3,13 @@ name: DocGen
 on:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     name: Generate Documentation
 

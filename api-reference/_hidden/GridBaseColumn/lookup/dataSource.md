@@ -7,14 +7,8 @@ default: undefined
 ##### shortDescription
 Specifies the data source for the lookup column.
 
-##### param(options): Object
+##### param(options): ColumnLookupDataSourceArg
 Information on the current row.
-
-##### field(options.data): Object
-The row's data.
-
-##### field(options.key): any
-The row's key.
 
 ##### return: Array<any> | Store | DataSource_Options
 An array of objects or primitives, a store instance, or a **DataSource** configuration.

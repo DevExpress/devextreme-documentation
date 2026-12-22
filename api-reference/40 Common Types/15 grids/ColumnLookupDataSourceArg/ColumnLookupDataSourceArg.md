@@ -3,10 +3,10 @@ id: ColumnLookupDataSourceArg
 module: common/grids
 export: ColumnLookupDataSourceArg
 type: Object
+generateTypeLink: 
 ---
 ---
 ##### shortDescription
-<!-- Description goes here -->
+Current row information.
 
 ---
-<!-- Description goes here -->

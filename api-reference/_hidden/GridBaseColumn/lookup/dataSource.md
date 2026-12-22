@@ -8,7 +8,7 @@ default: undefined
 Specifies the data source for the lookup column.
 
 ##### param(options): ColumnLookupDataSourceArg
-Information on the current row.
+Current row information.
 
 ##### return: Array<any> | Store | DataSource_Options
 An array of objects or primitives, a store instance, or a **DataSource** configuration.

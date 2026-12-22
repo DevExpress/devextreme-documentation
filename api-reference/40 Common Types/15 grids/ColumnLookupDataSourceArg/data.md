@@ -4,7 +4,6 @@ type: any
 ---
 ---
 ##### shortDescription
-<!-- Description goes here -->
+The row's data.
 
 ---
-<!-- Description goes here -->
